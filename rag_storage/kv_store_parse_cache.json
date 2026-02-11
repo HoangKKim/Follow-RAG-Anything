@@ -1,0 +1,503 @@
+{
+  "7e87e1ff4478d33709c4185262b646fb": {
+    "content_list": [
+      {
+        "type": "text",
+        "text": "Sample Document for PDF Testing",
+        "page_idx": 0
+      },
+      {
+        "type": "text",
+        "text": "Introduction",
+        "page_idx": 0
+      },
+      {
+        "type": "text",
+        "text": "This is a simple document created to test basic PDF functionality. It includes various text formatting options to ensure proper rendering in PDF readers.",
+        "page_idx": 0
+      },
+      {
+        "type": "text",
+        "text": "Text Formatting Examples",
+        "page_idx": 0
+      },
+      {
+        "type": "text",
+        "text": "1. Bold text is used for emphasis.",
+        "page_idx": 0
+      },
+      {
+        "type": "text",
+        "text": "2. Italic text can be used for titles or subtle emphasis.",
+        "page_idx": 0
+      },
+      {
+        "type": "text",
+        "text": "3. Strikethrough is used to show deleted text.",
+        "page_idx": 0
+      },
+      {
+        "type": "text",
+        "text": "Lists",
+        "page_idx": 0
+      },
+      {
+        "type": "text",
+        "text": "Here's an example of an unordered list:",
+        "page_idx": 0
+      },
+      {
+        "type": "text",
+        "text": "Item 1",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "Item 2",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "Item 3",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "And here's an ordered list:",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "1. First item",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "2. Second item",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "3. Third item",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "Quote",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "This is an example of a block quote. It can be used to highlight important information or citations.",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "Table",
+        "page_idx": 1
+      },
+      {
+        "type": "table",
+        "img_path": "",
+        "table_caption": "",
+        "table_footnote": "",
+        "table_body": {
+          "table_cells": [
+            {
+              "bbox": {
+                "l": 49.695,
+                "t": 658.15098,
+                "r": 97.349,
+                "b": 664.33498,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Header 1",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 219.6,
+                "t": 658.15098,
+                "r": 267.254,
+                "b": 664.33498,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Header 2",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 389.505,
+                "t": 658.15098,
+                "r": 437.159,
+                "b": 664.33498,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Header 3",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 49.695,
+                "t": 687.75498,
+                "r": 114.269,
+                "b": 693.94398,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Row 1, Col 1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 219.6,
+                "t": 687.75498,
+                "r": 284.174,
+                "b": 693.94398,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Row 1, Col 2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 389.505,
+                "t": 687.75498,
+                "r": 454.079,
+                "b": 693.94398,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Row 1, Col 3",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 49.695,
+                "t": 718.06998,
+                "r": 114.269,
+                "b": 724.2589800000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Row 2, Col 1",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 219.6,
+                "t": 718.06998,
+                "r": 284.174,
+                "b": 724.2589800000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Row 2, Col 2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 389.505,
+                "t": 718.06998,
+                "r": 454.079,
+                "b": 724.2589800000001,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Row 2, Col 3",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          "num_rows": 3,
+          "num_cols": 3,
+          "grid": [
+            [
+              {
+                "bbox": {
+                  "l": 49.695,
+                  "t": 658.15098,
+                  "r": 97.349,
+                  "b": 664.33498,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Header 1",
+                "column_header": true,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 219.6,
+                  "t": 658.15098,
+                  "r": 267.254,
+                  "b": 664.33498,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "Header 2",
+                "column_header": true,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 389.505,
+                  "t": 658.15098,
+                  "r": 437.159,
+                  "b": 664.33498,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Header 3",
+                "column_header": true,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 49.695,
+                  "t": 687.75498,
+                  "r": 114.269,
+                  "b": 693.94398,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Row 1, Col 1",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 219.6,
+                  "t": 687.75498,
+                  "r": 284.174,
+                  "b": 693.94398,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "Row 1, Col 2",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 389.505,
+                  "t": 687.75498,
+                  "r": 454.079,
+                  "b": 693.94398,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Row 1, Col 3",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 49.695,
+                  "t": 718.06998,
+                  "r": 114.269,
+                  "b": 724.2589800000001,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Row 2, Col 1",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 219.6,
+                  "t": 718.06998,
+                  "r": 284.174,
+                  "b": 724.2589800000001,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "Row 2, Col 2",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 389.505,
+                  "t": 718.06998,
+                  "r": 454.079,
+                  "b": 724.2589800000001,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Row 2, Col 3",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ]
+          ]
+        },
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "This document demonstrates various formatting options that should translate well to PDF format.",
+        "page_idx": 1
+      },
+      {
+        "type": "text",
+        "text": "This sample PDF file is provided by Sample-Files.com. Visit us for more sample files and resources.",
+        "page_idx": 1
+      }
+    ],
+    "doc_id": "doc-08049efd0150589b805863c197b7fa4d",
+    "mtime": 1770007586.246297,
+    "parse_config": {
+      "parser": "docling",
+      "parse_method": "auto"
+    },
+    "cached_at": 1770737926.139244,
+    "cache_version": "1.0",
+    "create_time": 1770737926,
+    "update_time": 1770737926,
+    "_id": "7e87e1ff4478d33709c4185262b646fb"
+  }
+}

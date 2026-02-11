@@ -1,0 +1,9 @@
+{
+  "doc-08049efd0150589b805863c197b7fa4d": {
+    "content": "Sample Document for PDF Testing\n\nIntroduction\n\nThis is a simple document created to test basic PDF functionality. It includes various text formatting options to ensure proper rendering in PDF readers.\n\nText Formatting Examples\n\n1. Bold text is used for emphasis.\n\n2. Italic text can be used for titles or subtle emphasis.\n\n3. Strikethrough is used to show deleted text.\n\nLists\n\nHere's an example of an unordered list:\n\nItem 1\n\nItem 2\n\nItem 3\n\nAnd here's an ordered list:\n\n1. First item\n\n2. Second item\n\n3. Third item\n\nQuote\n\nThis is an example of a block quote. It can be used to highlight important information or citations.\n\nTable\n\nThis document demonstrates various formatting options that should translate well to PDF format.\n\nThis sample PDF file is provided by Sample-Files.com. Visit us for more sample files and resources.",
+    "file_path": "basic-text.pdf",
+    "create_time": 1770737926,
+    "update_time": 1770737926,
+    "_id": "doc-08049efd0150589b805863c197b7fa4d"
+  }
+}

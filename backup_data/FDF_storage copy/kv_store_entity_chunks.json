@@ -1,0 +1,630 @@
+{
+  "Bosch": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db",
+      "chunk-50366431a6b08015047ff179d55cc406",
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be",
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 4,
+    "create_time": 1770743002,
+    "update_time": 1770743002,
+    "_id": "Bosch"
+  },
+  "C/TX": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db",
+      "chunk-50366431a6b08015047ff179d55cc406",
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf",
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 4,
+    "create_time": 1770743002,
+    "update_time": 1770743002,
+    "_id": "C/TX"
+  },
+  "OE/LE": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743002,
+    "update_time": 1770743002,
+    "_id": "OE/LE"
+  },
+  "RBGF 100": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743002,
+    "update_time": 1770743002,
+    "_id": "RBGF 100"
+  },
+  "Risk Area \"Tax & Foreign Trade\"": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743002,
+    "update_time": 1770743002,
+    "_id": "Risk Area \"Tax & Foreign Trade\""
+  },
+  "German Fiscal Code": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743003,
+    "update_time": 1770743003,
+    "_id": "German Fiscal Code"
+  },
+  "CD 03402 Export Control And Sanctions": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743004,
+    "update_time": 1770743004,
+    "_id": "CD 03402 Export Control And Sanctions"
+  },
+  "Carbon Border Adjustment Mechanism (CBAM)": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743004,
+    "update_time": 1770743004,
+    "_id": "Carbon Border Adjustment Mechanism (CBAM)"
+  },
+  "RBGF 109": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743009,
+    "update_time": 1770743009,
+    "_id": "RBGF 109"
+  },
+  "RBGF 120": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db",
+      "chunk-50366431a6b08015047ff179d55cc406",
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 3,
+    "create_time": 1770743010,
+    "update_time": 1770743010,
+    "_id": "RBGF 120"
+  },
+  "Public Charges, Fees Or Contributions": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743011,
+    "update_time": 1770743011,
+    "_id": "Public Charges, Fees Or Contributions"
+  },
+  "LE Management": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743012,
+    "update_time": 1770743012,
+    "_id": "LE Management"
+  },
+  "SOCOS-RB - PROD API": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db",
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf"
+    ],
+    "count": 2,
+    "create_time": 1770743012,
+    "update_time": 1770743012,
+    "_id": "SOCOS-RB - PROD API"
+  },
+  "BEGE": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743012,
+    "update_time": 1770743012,
+    "_id": "BEGE"
+  },
+  "RBGF 101": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743012,
+    "update_time": 1770743012,
+    "_id": "RBGF 101"
+  },
+  "RG": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db"
+    ],
+    "count": 1,
+    "create_time": 1770743015,
+    "update_time": 1770743015,
+    "_id": "RG"
+  },
+  "TOGE": {
+    "chunk_ids": [
+      "chunk-ad9269cc5654c2e33d6a2104aa1315db",
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 2,
+    "create_time": 1770743015,
+    "update_time": 1770743015,
+    "_id": "TOGE"
+  },
+  "C/CM": {
+    "chunk_ids": [
+      "chunk-50366431a6b08015047ff179d55cc406"
+    ],
+    "count": 1,
+    "create_time": 1770743042,
+    "update_time": 1770743042,
+    "_id": "C/CM"
+  },
+  "Public Prosecutor's Office": {
+    "chunk_ids": [
+      "chunk-50366431a6b08015047ff179d55cc406"
+    ],
+    "count": 1,
+    "create_time": 1770743042,
+    "update_time": 1770743042,
+    "_id": "Public Prosecutor's Office"
+  },
+  "Criminal And Administrative Fines Offices": {
+    "chunk_ids": [
+      "chunk-50366431a6b08015047ff179d55cc406"
+    ],
+    "count": 1,
+    "create_time": 1770743044,
+    "update_time": 1770743044,
+    "_id": "Criminal And Administrative Fines Offices"
+  },
+  "Big4 Tax Consulting Firms": {
+    "chunk_ids": [
+      "chunk-50366431a6b08015047ff179d55cc406",
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 2,
+    "create_time": 1770743045,
+    "update_time": 1770743045,
+    "_id": "Big4 Tax Consulting Firms"
+  },
+  "Indirect Tax Determination": {
+    "chunk_ids": [
+      "chunk-50366431a6b08015047ff179d55cc406"
+    ],
+    "count": 1,
+    "create_time": 1770743045,
+    "update_time": 1770743045,
+    "_id": "Indirect Tax Determination"
+  },
+  "Order To Cash": {
+    "chunk_ids": [
+      "chunk-50366431a6b08015047ff179d55cc406"
+    ],
+    "count": 1,
+    "create_time": 1770743045,
+    "update_time": 1770743045,
+    "_id": "Order To Cash"
+  },
+  "S4": {
+    "chunk_ids": [
+      "chunk-50366431a6b08015047ff179d55cc406"
+    ],
+    "count": 1,
+    "create_time": 1770743048,
+    "update_time": 1770743048,
+    "_id": "S4"
+  },
+  "CD 03200": {
+    "chunk_ids": [
+      "chunk-50366431a6b08015047ff179d55cc406"
+    ],
+    "count": 1,
+    "create_time": 1770743049,
+    "update_time": 1770743049,
+    "_id": "CD 03200"
+  },
+  "BOSCH": {
+    "chunk_ids": [
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf"
+    ],
+    "count": 1,
+    "create_time": 1770743050,
+    "update_time": 1770743050,
+    "_id": "BOSCH"
+  },
+  "OE": {
+    "chunk_ids": [
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf",
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 2,
+    "create_time": 1770743074,
+    "update_time": 1770743074,
+    "_id": "OE"
+  },
+  "LE": {
+    "chunk_ids": [
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf",
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 2,
+    "create_time": 1770743077,
+    "update_time": 1770743077,
+    "_id": "LE"
+  },
+  "C/TXP": {
+    "chunk_ids": [
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf",
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 2,
+    "create_time": 1770743078,
+    "update_time": 1770743078,
+    "_id": "C/TXP"
+  },
+  "SLA": {
+    "chunk_ids": [
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf",
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 2,
+    "create_time": 1770743079,
+    "update_time": 1770743079,
+    "_id": "SLA"
+  },
+  "Four-Eyes Principle": {
+    "chunk_ids": [
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf"
+    ],
+    "count": 1,
+    "create_time": 1770743081,
+    "update_time": 1770743081,
+    "_id": "Four-Eyes Principle"
+  },
+  "Tax And Customs Requirements": {
+    "chunk_ids": [
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf"
+    ],
+    "count": 1,
+    "create_time": 1770743082,
+    "update_time": 1770743082,
+    "_id": "Tax And Customs Requirements"
+  },
+  "SB": {
+    "chunk_ids": [
+      "chunk-6cfdf05d3623fa59ccbd14fada9ebedf",
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 2,
+    "create_time": 1770743083,
+    "update_time": 1770743083,
+    "_id": "SB"
+  },
+  "SOCOS-RB - PROD API [tex4fe]": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743090,
+    "update_time": 1770743090,
+    "_id": "SOCOS-RB - PROD API [tex4fe]"
+  },
+  "C/TX Department": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743108,
+    "update_time": 1770743108,
+    "_id": "C/TX Department"
+  },
+  "Expats": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743109,
+    "update_time": 1770743109,
+    "_id": "Expats"
+  },
+  "SBF/DRAS Release Processes": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743110,
+    "update_time": 1770743110,
+    "_id": "SBF/DRAS Release Processes"
+  },
+  "GRC-Hub": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743110,
+    "update_time": 1770743110,
+    "_id": "GRC-Hub"
+  },
+  "C/HR": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743112,
+    "update_time": 1770743112,
+    "_id": "C/HR"
+  },
+  "GS/HRS": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743114,
+    "update_time": 1770743114,
+    "_id": "GS/HRS"
+  },
+  "C/CM Department": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743114,
+    "update_time": 1770743114,
+    "_id": "C/CM Department"
+  },
+  "RMS": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743114,
+    "update_time": 1770743114,
+    "_id": "RMS"
+  },
+  "ICS": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743114,
+    "update_time": 1770743114,
+    "_id": "ICS"
+  },
+  "CMS": {
+    "chunk_ids": [
+      "chunk-f5d72e04c3fde5a5ea3fe580e54234be"
+    ],
+    "count": 1,
+    "create_time": 1770743114,
+    "update_time": 1770743114,
+    "_id": "CMS"
+  },
+  "OEs": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743117,
+    "update_time": 1770743117,
+    "_id": "OEs"
+  },
+  "CD": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743117,
+    "update_time": 1770743117,
+    "_id": "CD"
+  },
+  "RCD": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743117,
+    "update_time": 1770743117,
+    "_id": "RCD"
+  },
+  "SOCOS-RB": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743145,
+    "update_time": 1770743145,
+    "_id": "SOCOS-RB"
+  },
+  "C/TXE": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743146,
+    "update_time": 1770743146,
+    "_id": "C/TXE"
+  },
+  "C/TXI": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743147,
+    "update_time": 1770743147,
+    "_id": "C/TXI"
+  },
+  "C/TXG": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743147,
+    "update_time": 1770743147,
+    "_id": "C/TXG"
+  },
+  "C/TXV": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743147,
+    "update_time": 1770743147,
+    "_id": "C/TXV"
+  },
+  "C/TXB": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743149,
+    "update_time": 1770743149,
+    "_id": "C/TXB"
+  },
+  "RBGD 103": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743151,
+    "update_time": 1770743151,
+    "_id": "RBGD 103"
+  },
+  "Bosch Connect": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743151,
+    "update_time": 1770743151,
+    "_id": "Bosch Connect"
+  },
+  "Compliance Whistleblower System": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743152,
+    "update_time": 1770743152,
+    "_id": "Compliance Whistleblower System"
+  },
+  "GB": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743177,
+    "update_time": 1770743177,
+    "_id": "GB"
+  },
+  "BU": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743179,
+    "update_time": 1770743179,
+    "_id": "BU"
+  },
+  "BSB": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743180,
+    "update_time": 1770743180,
+    "_id": "BSB"
+  },
+  "M/PU": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743180,
+    "update_time": 1770743180,
+    "_id": "M/PU"
+  },
+  "M/LO": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743181,
+    "update_time": 1770743181,
+    "_id": "M/LO"
+  },
+  "M/MS": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743182,
+    "update_time": 1770743182,
+    "_id": "M/MS"
+  },
+  "BBM": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743183,
+    "update_time": 1770743183,
+    "_id": "BBM"
+  },
+  "C/ID": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743184,
+    "update_time": 1770743184,
+    "_id": "C/ID"
+  },
+  "Local Tax And Customs Functions": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743184,
+    "update_time": 1770743184,
+    "_id": "Local Tax And Customs Functions"
+  },
+  "Tax Compliance": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743200,
+    "update_time": 1770743200,
+    "_id": "Tax Compliance"
+  },
+  "Customs Law": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743209,
+    "update_time": 1770743209,
+    "_id": "Customs Law"
+  },
+  "Bosch Group": {
+    "chunk_ids": [
+      "chunk-6056f8753d6fd01fb3162ac00f1dc869"
+    ],
+    "count": 1,
+    "create_time": 1770743377,
+    "update_time": 1770743377,
+    "_id": "Bosch Group"
+  }
+}

@@ -1,0 +1,393 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="truncate" attr.type="string"/>
+<key id="d12" for="edge" attr.name="created_at" attr.type="long"/>
+<key id="d11" for="edge" attr.name="file_path" attr.type="string"/>
+<key id="d10" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d9" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d8" for="edge" attr.name="description" attr.type="string"/>
+<key id="d7" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d6" for="node" attr.name="truncate" attr.type="string"/>
+<key id="d5" for="node" attr.name="created_at" attr.type="long"/>
+<key id="d4" for="node" attr.name="file_path" attr.type="string"/>
+<key id="d3" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d2" for="node" attr.name="description" attr.type="string"/>
+<key id="d1" for="node" attr.name="entity_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_id" attr.type="string"/>
+<graph edgedefault="undirected"><node id="Basic Table Demonstrating PDF Table Formatting (table)">
+  <data key="d0">Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d1">table</data>
+  <data key="d2">This table illustrates a simple 3x3 grid with headers and generic data to demonstrate tabular formatting in a PDF. Its purpose is to show how tables appear and align within PDF documents, aligning with the document's theme of testing formatting options.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737953</data>
+</node>
+<node id="Table">
+  <data key="d0">Table</data>
+  <data key="d1">artifact</data>
+  <data key="d2">The table is a small, well-organized structure with three columns and three rows, including one header row, serving to demonstrate tabular formatting in a PDF document.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737986</data>
+  <data key="d6"></data>
+</node>
+<node id="Header Row">
+  <data key="d0">Header Row</data>
+  <data key="d1">concept</data>
+  <data key="d2">The header row contains column headers ('Header 1', 'Header 2', 'Header 3'), which define the type of information contained within each column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737986</data>
+  <data key="d6"></data>
+</node>
+<node id="Header 1">
+  <data key="d0">Header 1</data>
+  <data key="d1">content</data>
+  <data key="d2">Header 1 is a column header in the table describing the type of content in the first column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737986</data>
+  <data key="d6"></data>
+</node>
+<node id="Header 2">
+  <data key="d0">Header 2</data>
+  <data key="d1">content</data>
+  <data key="d2">Header 2 is a column header in the table describing the type of content in the second column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737987</data>
+  <data key="d6"></data>
+</node>
+<node id="Header 3">
+  <data key="d0">Header 3</data>
+  <data key="d1">content</data>
+  <data key="d2">Header 3 is a column header in the table describing the type of content in the third column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737988</data>
+  <data key="d6"></data>
+</node>
+<node id="Row 1, Col 1">
+  <data key="d0">Row 1, Col 1</data>
+  <data key="d1">data</data>
+  <data key="d2">Row 1, Col 1 is a data cell in the table located in the first row and the first column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737989</data>
+  <data key="d6"></data>
+</node>
+<node id="Row 1, Col 2">
+  <data key="d0">Row 1, Col 2</data>
+  <data key="d1">data</data>
+  <data key="d2">Row 1, Col 2 is a data cell in the table located in the first row and the second column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737990</data>
+  <data key="d6"></data>
+</node>
+<node id="Row 1, Col 3">
+  <data key="d0">Row 1, Col 3</data>
+  <data key="d1">data</data>
+  <data key="d2">Row 1, Col 3 is a data cell in the table located in the first row and the third column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737991</data>
+  <data key="d6"></data>
+</node>
+<node id="Row 2, Col 1">
+  <data key="d0">Row 2, Col 1</data>
+  <data key="d1">data</data>
+  <data key="d2">Row 2, Col 1 is a data cell in the table located in the second row and the first column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737996</data>
+  <data key="d6"></data>
+</node>
+<node id="Row 2, Col 2">
+  <data key="d0">Row 2, Col 2</data>
+  <data key="d1">data</data>
+  <data key="d2">Row 2, Col 2 is a data cell in the table located in the second row and the second column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737997</data>
+  <data key="d6"></data>
+</node>
+<node id="Row 2, Col 3">
+  <data key="d0">Row 2, Col 3</data>
+  <data key="d1">data</data>
+  <data key="d2">Row 2, Col 3 is a data cell in the table located in the second row and the third column.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737997</data>
+  <data key="d6"></data>
+</node>
+<node id="PDF Document">
+  <data key="d0">PDF Document</data>
+  <data key="d1">artifact</data>
+  <data key="d2">The PDF document is the context in which the table is presented to showcase text and format styles for testing functionality.</data>
+  <data key="d3">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d4">basic-text.pdf</data>
+  <data key="d5">1770737997</data>
+  <data key="d6"></data>
+</node>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Table">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Table belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738070</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Header Row">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Header Row belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738074</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Header 1">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Header 1 belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738077</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Header 2">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Header 2 belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738080</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Header 3">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Header 3 belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738083</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Row 1, Col 1">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Row 1, Col 1 belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738087</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Row 1, Col 2">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Row 1, Col 2 belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738090</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Row 1, Col 3">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Row 1, Col 3 belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738093</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Row 2, Col 1">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Row 2, Col 1 belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738096</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Row 2, Col 2">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Row 2, Col 2 belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738099</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="Row 2, Col 3">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity Row 2, Col 3 belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738103</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Basic Table Demonstrating PDF Table Formatting (table)" target="PDF Document">
+  <data key="d7">10.0</data>
+  <data key="d8">Entity PDF Document belongs to Basic Table Demonstrating PDF Table Formatting (table)</data>
+  <data key="d9">belongs_to,contained_in,part_of</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738106</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Table" target="Header Row">
+  <data key="d7">1.0</data>
+  <data key="d8">The table contains a header row defining the structure and organization of the columns.</data>
+  <data key="d9">organizational framework,table structure</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738028</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Table" target="Row 1, Col 1">
+  <data key="d7">1.0</data>
+  <data key="d8">Row 1, Col 1 is a data cell that is part of the table's first row and first column.</data>
+  <data key="d9">data inclusion,table content</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738039</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Table" target="Row 1, Col 3">
+  <data key="d7">1.0</data>
+  <data key="d8">Row 1, Col 3 is a data cell that is part of the table's first row and third column.</data>
+  <data key="d9">data inclusion,table content</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738045</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Table" target="Row 2, Col 1">
+  <data key="d7">1.0</data>
+  <data key="d8">Row 2, Col 1 is a data cell that is part of the table's second row and first column.</data>
+  <data key="d9">data inclusion,table content</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738050</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Table" target="Row 1, Col 2">
+  <data key="d7">1.0</data>
+  <data key="d8">Row 1, Col 2 is a data cell that is part of the table's first row and second column.</data>
+  <data key="d9">data inclusion,table content</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738055</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Table" target="Row 2, Col 3">
+  <data key="d7">1.0</data>
+  <data key="d8">Row 2, Col 3 is a data cell that is part of the table's second row and third column.</data>
+  <data key="d9">data inclusion,table content</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738058</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Table" target="Row 2, Col 2">
+  <data key="d7">1.0</data>
+  <data key="d8">Row 2, Col 2 is a data cell that is part of the table's second row and second column.</data>
+  <data key="d9">data inclusion,table content</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738062</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Table" target="PDF Document">
+  <data key="d7">1.0</data>
+  <data key="d8">The table serves as an example within the PDF document to demonstrate tabular formatting and grid alignments.</data>
+  <data key="d9">formatting example,inclusion</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738067</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Header Row" target="Header 1">
+  <data key="d7">1.0</data>
+  <data key="d8">Header Row includes the column header 'Header 1,' which defines the first column's content.</data>
+  <data key="d9">column definition,header content</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738031</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Header Row" target="Header 2">
+  <data key="d7">1.0</data>
+  <data key="d8">Header Row includes the column header 'Header 2,' which defines the second column's content.</data>
+  <data key="d9">column definition,header content</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738035</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Header Row" target="Header 3">
+  <data key="d7">1.0</data>
+  <data key="d8">Header Row includes the column header 'Header 3,' which defines the third column's content.</data>
+  <data key="d9">column definition,header content</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738041</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Header 1" target="Row 1, Col 1">
+  <data key="d7">1.0</data>
+  <data key="d8">Header 1 defines the type of content within the first column, which includes the cell 'Row 1, Col 1.'</data>
+  <data key="d9">column assignment,content association</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738035</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Header 1" target="Row 2, Col 1">
+  <data key="d7">1.0</data>
+  <data key="d8">Header 1 defines the type of content within the first column, which includes the cell 'Row 2, Col 1.'</data>
+  <data key="d9">column assignment,content association</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738039</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Header 2" target="Row 1, Col 2">
+  <data key="d7">1.0</data>
+  <data key="d8">Header 2 defines the type of content within the second column, which includes the cell 'Row 1, Col 2.'</data>
+  <data key="d9">column assignment,content association</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738041</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Header 2" target="Row 2, Col 2">
+  <data key="d7">1.0</data>
+  <data key="d8">Header 2 defines the type of content within the second column, which includes the cell 'Row 2, Col 2.'</data>
+  <data key="d9">column assignment,content association</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738047</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Header 3" target="Row 1, Col 3">
+  <data key="d7">1.0</data>
+  <data key="d8">Header 3 defines the type of content within the third column, which includes the cell 'Row 1, Col 3.'</data>
+  <data key="d9">column assignment,content association</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738050</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Header 3" target="Row 2, Col 3">
+  <data key="d7">1.0</data>
+  <data key="d8">Header 3 defines the type of content within the third column, which includes the cell 'Row 2, Col 3.'</data>
+  <data key="d9">column assignment,content association</data>
+  <data key="d10">chunk-b912f3c287c8ec6e12c480f8a820b4b8</data>
+  <data key="d11">basic-text.pdf</data>
+  <data key="d12">1770738062</data>
+  <data key="d13"></data>
+</edge>
+</graph></graphml>
